@@ -1,5 +1,5 @@
 IRC Server
-A simple Internet Relay Chat (IRC) server implementation from the 42 curriculum.
+A simple Internet Relay Chat (IRC) server implementation.
 
 Description
 This project involves creating an IRC server that follows the RFC 1459 protocol specifications. The server allows multiple clients to connect, communicate in channels, and exchange private messages while handling basic IRC operations.
